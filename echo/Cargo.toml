@@ -1,0 +1,11 @@
+[package]
+edition.workspace = true
+name = "echo"
+version.workspace = true
+
+[[bin]]
+name = "echo"
+path = "main.rs"
+
+
+[dependencies]
